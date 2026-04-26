@@ -1,0 +1,60 @@
+@import url('https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Fredoka", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  /* Duolingo-style Soft Palette */
+  --color-duo-purple: #7B61FF;
+  --color-duo-lavender: #F4F2FF;
+  --color-duo-soft: #A38FFF;
+  --color-duo-white: #FFFFFF;
+  --color-duo-gray: #E5E5E5;
+  --color-duo-text: #4B4B4B;
+  --color-duo-text-light: #777777;
+  --color-duo-success: #58CC02;
+  --color-duo-error: #FF4B4B;
+
+  /* BioMedix Tactical Palette */
+  --color-biomed-bg: #0f172a;
+  --color-biomed-surface: #1e293b;
+  --color-biomed-accent: #6366f1;
+  --color-biomed-text-p: #f8fafc;
+  --color-biomed-text-s: #94a3b8;
+  --color-biomed-border: #334155;
+  --color-biomed-success: #10b981;
+}
+
+@layer base {
+  body {
+    @apply bg-duo-lavender text-duo-text font-sans;
+  }
+  h1, h2, h3 {
+    @apply font-display;
+  }
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Custom shadow for cards */
+.duo-card-shadow {
+  box-shadow: 0px 4px 0px #E5E5E5;
+}
+.duo-button-shadow {
+  box-shadow: 0px 4px 0px #C5B8FF;
+}
+.duo-button-shadow-active {
+  box-shadow: 0px 0px 0px #C5B8FF;
+  transform: translateY(4px);
+}
+.duo-success-shadow {
+  box-shadow: 0px 4px 0px #46A302;
+}
